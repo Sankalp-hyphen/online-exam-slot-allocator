@@ -61,7 +61,7 @@ Author
 
 Developed as a student academic project.
 
-Application Screenshot
+## Application Screenshot
 
-"Online Exam Slot Allocator GUI" (Screenshot%20(1).png)
+![Online Exam Slot Allocator GUI](ss.jpeg)
 
