@@ -72,3 +72,10 @@ Developed as a student academic project.
 - `ss.jpeg` – Application screenshot
 - `README.md` – Project documentation
 
+- ## Features
+
+- Graphical User Interface (GUI)
+- Exam slot allocation
+- Java-based application
+- User-friendly interface
+
