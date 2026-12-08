@@ -60,3 +60,8 @@ This project was developed as a Java academic micro-project to demonstrate the p
 Author
 
 Developed as a student academic project.
+
+Application Screenshot
+
+"Online Exam Slot Allocator GUI" (Screenshot%20(1).png)
+
