@@ -65,3 +65,10 @@ Developed as a student academic project.
 
 ![Online Exam Slot Allocator GUI](ss.jpeg)
 
+## Project Structure
+
+- `Main.java` – Main program file
+- `OnlineExamSlotAllocatorGUI.java` – Graphical user interface
+- `ss.jpeg` – Application screenshot
+- `README.md` – Project documentation
+
